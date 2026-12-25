@@ -1,0 +1,9 @@
+{
+  "preset": "velvet_noir",
+  "duration": 30.0,
+  "fps": 30,
+  "captions": false,
+  "cursor": false,
+  "tooltip": false,
+  "end_pullback": true
+}

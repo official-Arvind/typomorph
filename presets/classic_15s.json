@@ -1,0 +1,9 @@
+{
+  "preset": "candlelit_gold",
+  "duration": 15.2,
+  "fps": 30,
+  "captions": true,
+  "cursor": true,
+  "tooltip": true,
+  "end_pullback": false
+}

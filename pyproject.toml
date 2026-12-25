@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typomorph"
+version = "1.0.0"
+description = "Face-aware 60-language typographic halftone portrait reel generator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "yt-dlp>=2024.1.0",
+]
+
+[project.optional-dependencies]
+face = ["opencv-python-headless>=4.8.0"]
+
+[project.scripts]
+typomorph = "typomorph.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["typomorph*"]
+
+[project.urls]
+Homepage = "https://github.com/official-Arvind/typomorph"
+Repository = "https://github.com/official-Arvind/typomorph"

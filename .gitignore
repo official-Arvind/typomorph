@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.cache/
+*.mp4
+*.m4a
+*.jpg
+*.png
+models/*.onnx
+!examples/sample_portrait.jpg
+!examples/preview_showcase.jpg
+!examples/demo_*.mp4
